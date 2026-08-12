@@ -1,0 +1,29 @@
+{
+  "name": "codex-banked-apply",
+  "version": "0.1.0",
+  "description": "Preview and apply a banked Codex reset through an already-running Codex app-server.",
+  "type": "module",
+  "bin": {
+    "codex-banked-apply": "bin/codex-banked-apply.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "scripts": {
+    "check": "node --check bin/codex-banked-apply.js",
+    "preview": "node bin/codex-banked-apply.js",
+    "pack:check": "npm pack --dry-run"
+  },
+  "keywords": [
+    "codex",
+    "openai",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}
