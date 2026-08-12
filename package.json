@@ -19,6 +19,14 @@
     "openai",
     "cli"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nhoss2/codex-banked-apply.git"
+  },
+  "homepage": "https://github.com/nhoss2/codex-banked-apply#readme",
+  "bugs": {
+    "url": "https://github.com/nhoss2/codex-banked-apply/issues"
+  },
   "license": "MIT",
   "engines": {
     "node": ">=18"
